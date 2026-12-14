@@ -17,15 +17,13 @@ I like the questions that come up after the happy path works. **What if someone 
 - **Leap of Faith Technologies** · I cut average response latency by about **40%** through indexing, structured logging, and service tuning.
 - **Accenture** · I led delivery of an Angular visualization module for 200+ users across five business units. Feature adoption rose from **23% to 63%**.
 
-- 🌱 I’m currently learning **React internals, backend scalability, cloud infra, and clean architecture**
-
-- 👯 I’m looking to collaborate on **Hackathons, open-source, and ambitious side projects**
-
-- 🤝 I’m looking for help with **Advanced system design & scaling decisions**
-
 ## Toolbox
 
 **Interfaces** · React, Angular, TypeScript, JavaScript, HTML, CSS, Figma<br>
 **Services** · Java, Spring Boot, Python, FastAPI, Django, Node.js, C#, .NET<br>
 **Data** · PostgreSQL, MySQL, Redis<br>
 **Infrastructure & tools** · AWS, Google Cloud, Docker, Kubernetes, Linux, Git, Postman
+
+## Let’s build something
+
+I’m digging into React internals and how to scale backend services. If you’re working on an open-source project or putting together a hackathon team, [tell me what you’re building](mailto:shreyamp1999@gmail.com). Bonus points if you have a bug that only shows up at 2 AM.
