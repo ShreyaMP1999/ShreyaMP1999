@@ -1,7 +1,6 @@
-<h1 align="center">Hi 👋, I'm Shreya Padaganur</h1>
-<h3 align="center">A passionate FullStack Engineer</h3>
+![Shreya Padaganur — Full-stack engineer working across web applications, applied AI, and data systems](assets/profile.svg)
 
-- 🔭 I’m currently working on **Full-stack products that actually solve problems (not just demos)**
+I like the questions that come up after the happy path works. **What if someone clicks Pay twice?** What if the delivery update comes in before the departure scan? What if an AI assistant invents a qualification?
 
 - 🌱 I’m currently learning **React internals, backend scalability, cloud infra, and clean architecture**
 
