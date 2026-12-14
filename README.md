@@ -4,6 +4,11 @@ I like the questions that come up after the happy path works. **What if someone 
 
 [Portfolio](https://my-portfolio-alpha-eight-71.vercel.app) · [Résumé](https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link) · [LinkedIn](https://linkedin.com/in/shreyamp) · [Email](mailto:shreyamp1999@gmail.com) · [Instagram](https://instagram.com/shred_m_p)
 
+## In production
+
+- **Leap of Faith Technologies** · I cut average response latency by about **40%** through indexing, structured logging, and service tuning.
+- **Accenture** · I led delivery of an Angular visualization module for 200+ users across five business units. Feature adoption rose from **23% to 63%**.
+
 - 🌱 I’m currently learning **React internals, backend scalability, cloud infra, and clean architecture**
 
 - 👯 I’m looking to collaborate on **Hackathons, open-source, and ambitious side projects**
