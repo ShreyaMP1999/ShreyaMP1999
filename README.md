@@ -2,29 +2,13 @@
 
 I like the questions that come up after the happy path works. **What if someone clicks Pay twice?** What if the delivery update comes in before the departure scan? What if an AI assistant invents a qualification?
 
+[Portfolio](https://my-portfolio-alpha-eight-71.vercel.app) · [Résumé](https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link) · [LinkedIn](https://linkedin.com/in/shreyamp) · [Email](mailto:shreyamp1999@gmail.com) · [Instagram](https://instagram.com/shred_m_p)
+
 - 🌱 I’m currently learning **React internals, backend scalability, cloud infra, and clean architecture**
 
 - 👯 I’m looking to collaborate on **Hackathons, open-source, and ambitious side projects**
 
 - 🤝 I’m looking for help with **Advanced system design & scaling decisions**
-
-- 👨‍💻 All of my projects are available at [https://my-portfolio-alpha-eight-71.vercel.app](https://my-portfolio-alpha-eight-71.vercel.app)
-
-- 📝 I regularly write articles on What I learn while building real projects
-
-- 💬 Ask me about **React, APIs, databases, debugging weird bugs at 2 AM**
-
-- 📫 How to reach me **shreyamp1999@gmail.com**
-
-- 📄 Know about my experiences ([https://drive.google.com/file/d/1pKTtZTfxh2KeJmHzdNilmH99CXuei6Ss/view](https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link))
-
-- ⚡ Fun fact **Lazy dev ≠ bad dev.... Pov: I love being Lazyyyyy....!!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shreyamp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shreyamp" height="30" width="40" /></a>
-<a href="https://instagram.com/shred_m_p" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shred_m_p" height="30" width="40" /></a>
-</p>
 
 <h3 align="left">🧠 Languages</h3>
 <p align="left">
