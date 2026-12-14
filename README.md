@@ -4,6 +4,14 @@ I like the questions that come up after the happy path works. **What if someone 
 
 [Portfolio](https://my-portfolio-alpha-eight-71.vercel.app) · [Résumé](https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link) · [LinkedIn](https://linkedin.com/in/shreyamp) · [Email](mailto:shreyamp1999@gmail.com) · [Instagram](https://instagram.com/shred_m_p)
 
+## Selected builds
+
+| Project | How it handles the tricky part |
+| :--- | :--- |
+| [Payment Simulator](https://github.com/ShreyaMP1999/distributed-payment-sim) | Retry a completed transfer with the same key and payload. The Spring Boot API returns the original payment from PostgreSQL without a second debit. |
+| [Supply Chain Twin](https://github.com/ShreyaMP1999/Supply_Chain_Twin) | The Python demo receives delivery before departure. It removes duplicates and rebuilds the timeline by event time before scoring risk. |
+| [CareerLens](https://github.com/ShreyaMP1999/CareerLens) | The AI assistant drafts recruiter emails, shows the résumé evidence behind each draft, and flags unsupported claims. |
+
 ## In production
 
 - **Leap of Faith Technologies** · I cut average response latency by about **40%** through indexing, structured logging, and service tuning.
