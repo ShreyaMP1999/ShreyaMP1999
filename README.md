@@ -8,13 +8,11 @@
   <a href="https://my-portfolio-alpha-eight-71.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link">Résumé</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shreyamp">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shreyamp1999@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://instagram.com/shred_m_p">Instagram</a>
 </p>
 
-## Selected builds
+### ✦ A few favorites
 
-| Project | How it handles the tricky part |
-| :--- | :--- |
-| [Payment Simulator](https://github.com/ShreyaMP1999/distributed-payment-sim) | Retry a completed transfer with the same key and payload. The Spring Boot API returns the original payment from PostgreSQL without a second debit. |
-| [Supply Chain Twin](https://github.com/ShreyaMP1999/Supply_Chain_Twin) | The Python demo receives delivery before departure. It removes duplicates and rebuilds the timeline by event time before scoring risk. |
-| [CareerLens](https://github.com/ShreyaMP1999/CareerLens) | The AI assistant drafts recruiter emails, shows the résumé evidence behind each draft, and flags unsupported claims. |
+- [**CareerLens**](https://github.com/ShreyaMP1999/CareerLens) helps you see how your résumé fits a job.
+- [**Payment Simulator**](https://github.com/ShreyaMP1999/distributed-payment-sim) lets you try transfers with pretend money.
+- [**Supply Chain Twin**](https://github.com/ShreyaMP1999/Supply_Chain_Twin) shows which shipments might arrive late and why.
 
 ## In production
 
