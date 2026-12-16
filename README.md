@@ -1,8 +1,12 @@
-![Shreya Padaganur — Full-stack engineer working across web applications, applied AI, and data systems](assets/profile.svg)
+![Shreya Padaganur · Full-stack engineer](assets/profile.svg)
 
-I like the questions that come up after the happy path works. **What if someone clicks Pay twice?** What if the delivery update comes in before the departure scan? What if an AI assistant invents a qualification?
+<p align="center">
+  Hi, I’m Shreya 👋 I build web apps and AI tools that make everyday tasks easier.
+</p>
 
-[Portfolio](https://my-portfolio-alpha-eight-71.vercel.app) · [Résumé](https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link) · [LinkedIn](https://linkedin.com/in/shreyamp) · [Email](mailto:shreyamp1999@gmail.com) · [Instagram](https://instagram.com/shred_m_p)
+<p align="center">
+  <a href="https://my-portfolio-alpha-eight-71.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1HBcXBOZKMcijfqhK9wF9qXgR-Wje8USs/view?usp=share_link">Résumé</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shreyamp">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shreyamp1999@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://instagram.com/shred_m_p">Instagram</a>
+</p>
 
 ## Selected builds
 
